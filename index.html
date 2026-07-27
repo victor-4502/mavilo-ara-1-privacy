@@ -11,13 +11,14 @@
       --steel: #3A516B;
       --mist: #F7FBFE;
       --line: #C9D7E5;
+      --accent: #1A9BC7;
     }
     body {
       margin: 0;
       font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
       color: var(--ink);
       background: linear-gradient(180deg, #0B1F3A 0%, #163A5C 28%, var(--mist) 28%);
-      line-height: 1.55;
+      line-height: 1.6;
     }
     main {
       max-width: 760px;
@@ -32,10 +33,11 @@
       box-shadow: 0 10px 30px rgba(11, 31, 58, 0.08);
     }
     h1 { margin: 0 0 8px; font-size: 1.7rem; color: var(--navy); }
-    .meta { color: var(--steel); margin-bottom: 24px; }
+    .meta { color: var(--steel); margin-bottom: 24px; font-size: 0.95rem; }
     h2 { margin-top: 1.6rem; font-size: 1.15rem; color: var(--navy); }
     ul { padding-left: 1.2rem; }
-    a { color: #1A9BC7; }
+    a { color: var(--accent); font-weight: 600; }
+    p { margin: 0.75rem 0; }
   </style>
 </head>
 <body>
@@ -45,68 +47,71 @@
       <p class="meta"><strong>Mavilo Bionics</strong> · Última actualización: julio 2026</p>
 
       <p>
-        Esta política describe cómo la aplicación móvil <strong>Mavilo Ara 1</strong>
-        (“la App”) recoge, usa y protege información cuando usas nuestros servicios.
+        En <strong>Mavilo Bionics</strong> respetamos tu privacidad. Esta política explica qué datos
+        recopila la aplicación <strong>Mavilo Ara 1</strong> y cómo los utilizamos cuando usas
+        nuestros servicios de calibración y control de prótesis mioeléctricas.
       </p>
 
-      <h2>1. Datos que tratamos</h2>
+      <h2>1. Datos que recopilamos</h2>
       <ul>
-        <li><strong>Cuenta:</strong> correo electrónico y contraseña (autenticación).</li>
-        <li><strong>Perfil (opcional):</strong> nombre, apellido y teléfono.</li>
-        <li><strong>Dispositivo de prótesis:</strong> identificador técnico (<code>device_id</code>) y nombre Bluetooth asociados a tu cuenta.</li>
-        <li><strong>Uso de la App:</strong> datos necesarios para iniciar sesión, listar tu prótesis asignada y operar la calibración.</li>
-        <li><strong>Señal EMG / umbral:</strong> la telemetría EMG y el ajuste de umbral se procesan principalmente entre el teléfono y la prótesis por Bluetooth. El umbral puede guardarse en la prótesis.</li>
+        <li><strong>Cuenta de usuario:</strong> correo electrónico y contraseña para iniciar sesión.</li>
+        <li><strong>Perfil (opcional):</strong> nombre, apellido y teléfono, si la clínica los registra.</li>
+        <li><strong>Dispositivo asignado:</strong> identificador de la prótesis y nombre Bluetooth vinculados a tu cuenta.</li>
+        <li><strong>Señal muscular y umbral:</strong> la lectura de la señal y el ajuste de umbral se procesan entre el teléfono y la prótesis por Bluetooth. El umbral puede guardarse en la prótesis.</li>
       </ul>
 
-      <h2>2. Para qué usamos los datos</h2>
+      <h2>2. Cómo usamos tus datos</h2>
       <ul>
-        <li>Permitir el inicio de sesión y mantener tu sesión (si eliges “recordarme”).</li>
-        <li>Asociar tu cuenta solo a la(s) prótesis asignada(s) por la clínica.</li>
-        <li>Permitir calibración y control por Bluetooth.</li>
-        <li>Mejorar seguridad y soporte técnico.</li>
+        <li>Permitir el acceso a la aplicación y mantener tu sesión activa.</li>
+        <li>Asociar tu cuenta únicamente con la prótesis que te haya asignado la clínica.</li>
+        <li>Facilitar la calibración y el control de la prótesis por Bluetooth.</li>
+        <li>Brindar soporte técnico y mejorar la seguridad del servicio.</li>
       </ul>
 
-      <h2>3. Permisos del dispositivo</h2>
+      <h2>3. Permisos de la aplicación</h2>
       <p>
-        La App solicita permisos de <strong>Bluetooth / dispositivos cercanos</strong>
-        (y en versiones antiguas de Android, ubicación limitada si el sistema lo requiere)
-        para escanear y conectar la prótesis. Sin esos permisos no puede funcionar la conexión BLE.
+        Mavilo Ara 1 necesita acceso a <strong>Bluetooth</strong> (o dispositivos cercanos en Android)
+        para detectar y conectar tu prótesis. Sin este permiso la aplicación no puede funcionar.
+        En algunas versiones de Android el sistema puede solicitar permiso de ubicación de forma
+        limitada; esto es un requisito del sistema operativo, no usamos tu ubicación con otro fin.
       </p>
       <p>
-        También usa <strong>Internet</strong> para autenticación y carga de dispositivos asignados
-        (proveedor: Supabase). Tras el primer login, la App puede cachear localmente
-        la asignación del dispositivo para uso posterior.
-      </p>
-
-      <h2>4. Servicios de terceros</h2>
-      <p>
-        Usamos <strong>Supabase</strong> para autenticación y almacenamiento de perfiles
-        y asignaciones de dispositivos. Sus prácticas de privacidad se rigen por sus propias políticas.
+        La aplicación también utiliza <strong>Internet</strong> para el inicio de sesión y para
+        cargar los dispositivos asignados a tu cuenta. Tras el primer acceso, la asignación puede
+        guardarse localmente en el teléfono.
       </p>
 
-      <h2>5. Conservación y cierre de sesión</h2>
+      <h2>4. Proveedores de servicio</h2>
       <p>
-        Conservamos la información de cuenta mientras tu usuario exista en nuestros sistemas.
-        Al cerrar sesión en el teléfono se borran las asignaciones guardadas localmente.
-        Puedes solicitar acceso, corrección o eliminación de tu cuenta contactándonos.
+        Utilizamos servicios de nube para autenticación y gestión de cuentas. Estos proveedores
+        procesan los datos conforme a sus propias políticas de privacidad y bajo acuerdos de
+        protección de datos aplicables.
       </p>
 
-      <h2>6. Menores</h2>
+      <h2>5. Conservación de datos</h2>
       <p>
-        La App no está dirigida a menores sin supervisión de un adulto o clinica responsable.
+        Conservamos la información de tu cuenta mientras esté activa en nuestros sistemas.
+        Al cerrar sesión en la aplicación se eliminan los datos guardados localmente en el teléfono.
+        Puedes solicitar acceso, corrección o eliminación de tu cuenta escribiéndonos.
       </p>
 
-      <h2>7. Aviso importante</h2>
+      <h2>6. Menores de edad</h2>
       <p>
-        Mavilo Ara 1 es una herramienta de apoyo para calibración y control de prótesis.
-        No sustituye diagnóstico ni consejo médico profesional.
+        La aplicación está diseñada para uso bajo supervisión de un adulto responsable o de
+        personal clínico autorizado.
+      </p>
+
+      <h2>7. Aviso médico</h2>
+      <p>
+        Mavilo Ara 1 es una herramienta de apoyo para la calibración y el control de prótesis
+        mioeléctricas. No sustituye el diagnóstico, tratamiento ni la orientación de un
+        profesional de la salud.
       </p>
 
       <h2>8. Contacto</h2>
       <p>
-        Preguntas sobre privacidad: escribe a
-        <a href="mailto:mavilo.bionics@gmail.com">mavilo.bionics@gmail.com</a>
-        (sustituye este correo por el oficial de Mavilo cuando lo tengas).
+        Para cualquier consulta sobre esta política o sobre el tratamiento de tus datos, escríbenos a
+        <a href="mailto:contacto@mavilobionics.com">contacto@mavilobionics.com</a>.
       </p>
     </div>
   </main>
